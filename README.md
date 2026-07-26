@@ -45,6 +45,11 @@ Experience Anya Forger's adventures with an elegant pink-and-black themed Androi
 <b>Home Screen</b><br>
 <img src="Outputs/HomeScreen.jpeg" width="250">
 </td>
+
+<td align="center">
+<b>Home Screen</b><br>
+<img src="Outputs/Home2.jpeg" width="250">
+</td>
 </tr>
 
 <tr>
