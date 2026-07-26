@@ -33,23 +33,38 @@ Experience Anya Forger's adventures with an elegant pink-and-black themed Androi
 
 # 📱 Screenshots
 
-## Splash Screen
+<table align="center">
 
-<img src="Outputs/SplashScreen.jpeg" width="250"/>
+<tr>
+<td align="center">
+<b>Splash Screen</b><br>
+<img src="Outputs/SplashScreen.jpeg" width="250">
+</td>
 
----
+<td align="center">
+<b>Home Screen</b><br>
+<img src="Outputs/HomeScreen.jpeg" width="250">
+</td>
+</tr>
 
-## Home Screen
+<tr>
+<td align="center">
+<b>Chapter 1 - Page 1</b><br>
+<img src="Outputs/Chapter1_1.jpeg" width="220">
+</td>
 
-<img src="Outputs/HomeScreen.jpeg" width="250"/>
+<td align="center">
+<b>Chapter 1 - Page 2</b><br>
+<img src="Outputs/Chapter1_2.jpeg" width="220">
+</td>
 
----
+<td align="center">
+<b>Chapter 1 - Page 3</b><br>
+<img src="Outputs/Chapter1_3.jpeg" width="220">
+</td>
+</tr>
 
-## Chapter 1
-
-<img src="Outputs/Chapter1.jpeg" width="250"/>
-
-
+</table>
 
 ---
 
