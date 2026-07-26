@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="Outputs/logo.png" width="180"/>
+<img src="Outputs/logo.jpeg" width="180"/>
 
 ### 📖 A Beautiful Spy × Family Story Reading Android Application
 
@@ -35,19 +35,19 @@ Experience Anya Forger's adventures with an elegant pink-and-black themed Androi
 
 ## Splash Screen
 
-<img src="Outputs/SplashScreen.png" width="250"/>
+<img src="Outputs/SplashScreen.jpeg" width="250"/>
 
 ---
 
 ## Home Screen
 
-<img src="Outputs/HomeScreen.png" width="250"/>
+<img src="Outputs/HomeScreen.jpeg" width="250"/>
 
 ---
 
 ## Chapter 1
 
-<img src="Outputs/Chapter1.png" width="250"/>
+<img src="Outputs/Chapter1.jpeg" width="250"/>
 
 
 
