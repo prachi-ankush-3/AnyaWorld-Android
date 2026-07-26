@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050505">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Chapter 2"
+            android:textColor="#FF5FA8"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A Family Begins to Grow"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:layout_marginTop="8dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#FF2F8B"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="25dp"/>
+<ImageView
+    android:layout_width="match_parent"
+    android:layout_height="230dp"
+    android:layout_marginTop="20dp"
+    android:layout_marginBottom="20dp"
+    android:src="@drawable/ch2_1"
+    android:scaleType="centerCrop"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Morning sunlight gently slipped through the curtains, filling the little apartment with a warm golden glow."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="For the very first time in many years, Anya woke up with a smile."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="She wasn't in an orphanage anymore."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="She had a home."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:textStyle="bold"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="She stretched her tiny arms, jumped out of bed, and hurried toward the kitchen where a delicious smell drifted through the apartment."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Loid was already preparing breakfast."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Although he appeared calm as always, his thoughts were racing."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="🕵️ 'Operation Strix has officially begun. First, I need to prepare Anya for the entrance exam.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Anya quietly giggled."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="👧 'Papa always thinks so seriously.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Trying not to reveal that she could hear every thought, she simply smiled and climbed onto her chair."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+    <!-- Dialogue -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="👧 'Good morning, Papa!'"
+    android:textColor="#FF5FA8"
+    android:textStyle="bold"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Loid smiled back."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Dialogue -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="🕵️ 'Good morning, Anya.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="bold"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="For a brief moment, the apartment felt less like a fake home..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="...and more like a real family."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:textStyle="bold"/>
+
+    <!-- Divider -->
+
+<View
+android:layout_width="match_parent"
+android:layout_height="2dp"
+android:layout_marginTop="30dp"
+android:background="#FF2F8B"/>
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="25dp"
+android:text="After breakfast, Loid explained that Anya would soon have to attend one of the finest schools in the country."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="🏫 Eden Academy."
+    android:textColor="#FF5FA8"
+    android:textStyle="bold"
+    android:textSize="22sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="It was famous for its elegant uniforms, brilliant students, and strict entrance examinations."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Anya listened carefully."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Inside her head, however, she imagined something completely different."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="🏰 Huge castles..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🕵️ Secret spy classrooms..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="⚔️ Students battling villains..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="✨ And herself becoming the greatest secret agent ever."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="She couldn't stop smiling."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Image 2 -->
+
+<ImageView
+android:layout_width="match_parent"
+android:layout_height="230dp"
+android:layout_marginTop="25dp"
+android:layout_marginBottom="20dp"
+android:src="@drawable/ch2_2"
+android:scaleType="centerCrop"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Loid handed her several practice books."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="📚 'Let's begin studying.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Anya opened the first page."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="📖 History..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="➕ Mathematics..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="✍️ Grammar..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Her smile slowly disappeared."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="😣 'This is... difficult.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Loid patiently explained every question."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Anya tried her best, but every few minutes she became distracted by something else."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Sometimes she stared out the window."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Sometimes she imagined herself chasing villains across rooftops."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Sometimes she simply wondered what Loid was thinking."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Every time she secretly read his mind, she discovered that he cared far more about her success than he allowed himself to admit."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<View
+android:layout_width="match_parent"
+android:layout_height="2dp"
+android:layout_marginTop="30dp"
+android:background="#FF2F8B"/>
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="25dp"
+android:text="Days passed."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:textStyle="bold"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Morning after morning, they studied together."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Although Anya struggled with difficult lessons, she never gave up."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Not because she loved studying."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="But because she wanted Loid to be proud of her."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="🕵️ 'She's improving little by little.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="Anya secretly smiled."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="😊 'Papa praised me!'"
+    android:textColor="#FF5FA8"
+    android:textStyle="bold"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+    <!-- Image 3 -->
+
+<ImageView
+android:layout_width="match_parent"
+android:layout_height="230dp"
+android:layout_marginTop="25dp"
+android:layout_marginBottom="20dp"
+android:src="@drawable/ch2_3"
+android:scaleType="centerCrop"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="One afternoon, Loid suddenly stopped reading."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="A new thought crossed his mind."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+    <!-- Quote -->
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:background="#1C1C1C"
+android:padding="18dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="🧵 'A normal family should visit the tailor.'"
+    android:textColor="#FF5FA8"
+    android:textStyle="italic"
+    android:textSize="20sp"/>
+
+</LinearLayout>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="18dp"
+android:text="The entrance interview required proper clothing."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Together, they walked through busy streets filled with cheerful shoppers."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Everything amazed Anya."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:textStyle="bold"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🧸 Colorful toys."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🍭 Sweet shops."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🍦 Ice cream stands."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🐶 Dogs running happily beside their owners."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="She had never experienced such an ordinary day before."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="For someone who had spent most of her childhood moving from one family to another..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:lineSpacingExtra="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Even a simple walk felt magical."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="As they returned home carrying neatly folded clothes, Anya looked up at Loid."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="15dp"
+android:text="Without thinking, she gently reached for his hand."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Loid looked surprised for only a second..."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Then quietly held her hand in return."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Neither of them said a word."
+android:textColor="#FFFFFF"
+android:textSize="18sp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="But both of them smiled."
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:textStyle="bold"/>
+        <!-- Image 4 -->
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/ch2_4"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="That evening, after dinner, Anya sat beside the window watching the stars appear one by one."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:lineSpacingExtra="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="She thought about everything that had happened."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Only a few days ago..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="She had been alone."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Now she had someone who cooked breakfast for her."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Someone who helped her study."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Someone who walked beside her and held her hand."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="She hugged her favorite stuffed toy and whispered softly,"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <!-- Quote -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#1C1C1C"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💖 'Maybe... this is what having a family feels like.'"
+                android:textColor="#FF5FA8"
+                android:textStyle="italic"
+                android:textSize="20sp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="In the next room, Loid quietly finished writing his mission report."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Before closing the notebook, he paused."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="His thoughts drifted away from Operation Strix for just a moment."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Instead, he looked toward Anya's room."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A small smile appeared on his face."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perhaps..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This family wasn't becoming important only for the mission."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perhaps..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="It was becoming important to his heart."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <!-- Divider -->
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="30dp"
+            android:background="#FF2F8B"/>
+
+        <!-- End -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌸 End of Chapter 2"
+            android:textColor="#FF5FA8"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:gravity="center"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="As the entrance exam drew closer, Anya's biggest challenge was still waiting for her."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Little did she know..."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The next step toward becoming a true member of the Forger family would change all of their lives forever."
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <!-- Continue -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="#1C1C1C"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📖 To Be Continued in Chapter 3\nThe Search for a Mother"
+                android:textColor="#FF5FA8"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- Navigation -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="40dp"
+            android:paddingHorizontal="12dp">
+
+            <Button
+                android:id="@+id/previousBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_margin="6dp"
+                android:text="⬅️"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF2F8B"/>
+
+            <Button
+                android:id="@+id/homeBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_margin="6dp"
+                android:text="🏠"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF2F8B"/>
+
+            <Button
+                android:id="@+id/nextBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_margin="6dp"
+                android:text="➡️"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF2F8B"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
+
